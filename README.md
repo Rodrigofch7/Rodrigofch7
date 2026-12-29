@@ -1,4 +1,4 @@
-# Rodrigo França
+# Rodrigo França Chaves
 
 Applied economist, data scientist, and a graduate student in Computational Analysis and Public Policy at the University of Chicago. I work on regulated sectors: who owns water, power and housing, how they are taxed and governed, and what that does to the households on the other end.
 
