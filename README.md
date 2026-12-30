@@ -22,6 +22,11 @@ Data science and research intern at the World Bank's DECDI team, formerly DIME (
 | [Data Centers Next Door](https://github.com/Rodrigofch7/data-centers-urban-effects) · [live](https://rodrigofch7.github.io/data-centers/) | Python · geopandas · Spatial | Sets 45 permit-dated Chicago-area data centers against ZIP-level Zillow home values and Census measures of utility bills, density and poverty across 660 ZIPs in and around the metro area, examining what moved around each opening. Descriptive rather than causal. On a four-person course project, I did the scraping, geocoding, and dashboard. |
 | [Water Privatization and Health](https://www.sciencedirect.com/science/article/abs/pii/S0957178725000189?via%3Dihub) | Panel Data · DiD | Asks whether Brazil's earlier water privatizations justified the 2020 sanitation law, comparing matched municipalities from 1998 to 2021. Significant reductions in under-five diarrheal morbidity, no effect on unrelated diseases, results varying across municipalities. Published in *Utilities Policy*, first author. |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-stats-dark.svg">
+  <img src="assets/github-stats-light.svg" alt="GitHub activity: commits in the last 12 months and the language mix of my public repositories, updated daily" width="460">
+</picture>
+
 ## background
 
 🇧🇷 Brazilian &nbsp;·&nbsp; 📍 Chicago, IL &nbsp;·&nbsp; 🎓 UChicago MSCAPP
