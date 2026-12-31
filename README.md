@@ -1,6 +1,6 @@
 # Rodrigo França Chaves
 
-Applied economist, data scientist, and a graduate student in Computational Analysis and Public Policy at the University of Chicago. I use causal inference and machine learning to study regulated sectors: who owns water, power and housing, how they are taxed and governed, and what that does to households.
+Applied economist, data scientist, and a graduate student in Computational Analysis and Public Policy at the University of Chicago. I use causal inference and machine learning to study regulated sectors: who owns water, power, transit and housing, how they are taxed and governed, and what that does to households.
 
 Most of it starts with building data that did not exist in usable form. Police battalion boundaries that were never published, reconstructed from clustered incidents. A satellite detection threshold set at nearly twice its recommended value. Century-old insurance atlases. Twenty years of municipal records whose identifiers disagree between sources. The econometrics is the second half; making the data mean something is usually the first. I try to be equally clear about what a result shows and about how much it depends on choices I made along the way.
 
