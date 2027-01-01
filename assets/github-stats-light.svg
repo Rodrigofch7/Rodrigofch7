@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="172" viewBox="0 0 460 172" role="img" aria-labelledby="t d">
-<title id="t">GitHub activity for Rodrigofch7</title><desc id="d">549 commits in the last 12 months across 5 public repositories. Languages: Python 59%, HTML 28%, Jupyter 5%, TeX 3%, CSS 3%, Other 2%.</desc>
+<title id="t">GitHub activity for Rodrigofch7</title><desc id="d">556 commits in the last 12 months across 5 public repositories. Languages: Python 60%, HTML 28%, Jupyter 5%, TeX 3%, CSS 3%, Other 2%.</desc>
 <rect x="0.5" y="0.5" width="459" height="171" rx="8" fill="#ffffff" stroke="#d0d7de"/>
 <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-<text x="24" y="50" font-size="30" font-weight="600" fill="#1f2328">549</text>
+<text x="24" y="50" font-size="30" font-weight="600" fill="#1f2328">556</text>
 <text x="24" y="72" font-size="13" fill="#59636e">commits in the last 12 months, across 5 public repositories</text>
 <text x="24" y="104" font-size="12" font-weight="600" fill="#1f2328">Languages</text>
 <rect x="24.0" y="112" width="243.1" height="8" rx="2" fill="#3b528b"/>
-<rect x="269.1" y="112" width="113.1" height="8" rx="2" fill="#21918c"/>
-<rect x="384.2" y="112" width="19.2" height="8" rx="2" fill="#5ec962"/>
-<rect x="405.4" y="112" width="8.9" height="8" rx="2" fill="#440154"/>
+<rect x="269.1" y="112" width="113.0" height="8" rx="2" fill="#21918c"/>
+<rect x="384.1" y="112" width="19.2" height="8" rx="2" fill="#5ec962"/>
+<rect x="405.3" y="112" width="9.0" height="8" rx="2" fill="#440154"/>
 <rect x="416.4" y="112" width="8.7" height="8" rx="2" fill="#fde725"/>
 <rect x="427.1" y="112" width="6.9" height="8" rx="2" fill="#8c96a0"/>
 <rect x="24" y="131" width="10" height="10" rx="2" fill="#3b528b"/>
-<text x="40" y="140" font-size="12" fill="#1f2328">Python <tspan fill="#59636e">59%</tspan></text>
+<text x="40" y="140" font-size="12" fill="#1f2328">Python <tspan fill="#59636e">60%</tspan></text>
 <rect x="164" y="131" width="10" height="10" rx="2" fill="#21918c"/>
 <text x="180" y="140" font-size="12" fill="#1f2328">HTML <tspan fill="#59636e">28%</tspan></text>
 <rect x="304" y="131" width="10" height="10" rx="2" fill="#5ec962"/>
